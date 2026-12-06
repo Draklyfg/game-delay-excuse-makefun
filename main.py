@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "We're delaying our biggest game because the apology for the last delay is 40 pages long and our lawyers are still on page one."
+ENTRY = "We're delaying our biggest game because the apology for the last delay ran to 40 pages and our lawyers are still stuck on page one."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
